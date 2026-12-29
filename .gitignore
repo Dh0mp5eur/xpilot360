@@ -1,0 +1,13 @@
+# construction
+build/
+__pycache__/
+# copies venant de la console, essais, reglages locaux : jamais dans Git
+/sauvegardes/
+/essais/
+/captures/
+/local/
+*.ini.console
+.env
+local.mk
+# instructions du systeme de Microsoft : chacun fabrique le sien (outils/entete_noyau.py)
+/greffon/noyau17559.h
